@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One photograph across every viewport.
 const heroPortrait = {
   src: "/images/bruna-hero.png",
-  alt: "Retrato de Bruna Borges de vestido branco, sentada em um banco alto em estúdio",
+  alt: "Retrato de Bruna Borges sorrindo, de terno vinho, em fundo de estúdio cinza",
 };
 
 export function Hero() {
